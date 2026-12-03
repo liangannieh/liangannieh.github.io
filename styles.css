@@ -469,6 +469,21 @@ h2 {
   font-size: 0.95rem;
 }
 
+.cv-service-group + .cv-service-group {
+  margin-top: 20px;
+}
+
+.cv-service-group h4 {
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.cv-service-dates {
+  color: var(--color-text-secondary);
+}
+
 @media (max-width: 640px) {
   .cv-dates {
     width: 110px;
