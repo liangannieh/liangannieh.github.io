@@ -125,7 +125,10 @@ h3 { margin: 0; font-family: var(--serif); font-weight: 600; font-size: 19px; }
 .paper-section p { margin: 0 0 14px; }
 
 /* Paper pages: sidebar shows only the menu and address; prominent back button */
-.side-minimal .side-nav { border-top: 0; padding-top: 0; }
+.side-minimal { background: none; border-right: 0; }
+.side-minimal .side-inner { top: 56px; }
+.side-minimal .side-nav { border-top: 0; padding-top: 4px; }
+.footer-addr { margin: 0 0 6px; }
 .back-btn { display: inline-block; padding: 7px 16px; border: 1px solid var(--accent); border-radius: var(--radius); font-size: 16px; font-weight: 600; color: var(--accent); background: #fff; transition: background-color 0.15s, color 0.15s; }
 .back-btn:hover { background: var(--accent); color: #fff; text-decoration: none; }
 .paper-page { margin-top: 20px; }
@@ -140,6 +143,7 @@ h3 { margin: 0; font-family: var(--serif); font-weight: 600; font-size: 19px; }
   .contact { display: none; }
   .mobile-addr { display: block; }
   main { flex: 1 1 100%; padding: 36px 32px 56px; }
+  .side-minimal { background: none; border-bottom: 0; padding-bottom: 0; }
 }
 
 /* Phones */
