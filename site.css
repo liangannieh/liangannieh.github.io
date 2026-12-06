@@ -118,6 +118,7 @@ h3 { margin: 0; font-family: var(--serif); font-weight: 600; font-size: 19px; }
 .paper-authors { margin: 0; font-size: 17px; color: var(--text-2); }
 .paper-venue { margin: 6px 0 0; font-size: 16px; }
 .paper-venue strong { font-style: italic; font-weight: 600; color: var(--accent); }
+.paper-draft { margin: 2px 0 0; font-size: 15px; color: var(--text-2); }
 .paper-conf { margin: 2px 0 0; font-size: 16px; }
 .paper-links { margin-top: 14px; }
 .paper-section { margin-top: 36px; }
