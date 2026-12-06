@@ -389,9 +389,6 @@
         <div class="pub-section" id="section-working">
           <h3 class="section-heading">Working Papers</h3>
 
-          <div class="pub-year-group">
-            <h4>2026</h4>
-
           <article class="pub-entry" data-topics="ai-econ info-acq">
             <div class="pub-title"><a href="papers/pages/ai-alignment.html">Friend or Foe: Delegating to an AI whose Alignment is Unknown</a></div>
             <div class="pub-authors"><a href="https://economics.mit.edu/people/faculty/drew-fudenberg">Drew Fudenberg</a> and Annie Liang</div>
@@ -403,6 +400,19 @@
   title = {Friend or Foe: Delegating to an {AI} whose Alignment is Unknown},
   year = {2026},
   note = {R\&amp;R at American Economic Review}
+}</pre></div>
+          </article>
+
+          <article class="pub-entry" data-topics="ai-econ">
+            <div class="pub-title"><a href="papers/pages/testing-fa-improvability.html">Testing the Fairness-Accuracy Improvability of Algorithms</a></div>
+            <div class="pub-authors"><a href="https://sites.google.com/site/ericjauerbach/">Eric Auerbach</a>, Annie Liang, <a href="https://okuchap.github.io/">Kyohei Okumura</a>, and <a href="https://sites.google.com/site/mtabordmeehan">Max Tabord-Meehan</a></div>
+            <div class="pub-venue">R&amp;R at <strong>Journal of Political Economy</strong></div>
+            <div class="pub-links"><a href="papers/Testing_FA_Improvability.pdf">PDF</a> <a href="#" class="bibtex-toggle" onclick="this.parentElement.nextElementSibling.classList.toggle('open'); return false;">BibTeX</a></div>
+            <div class="bibtex-block"><pre>@unpublished{auerbach2025testing,
+  author = {Eric Auerbach and Annie Liang and Kyohei Okumura and Max Tabord-Meehan},
+  title = {Testing the Fairness-Accuracy Improvability of Algorithms},
+  year = {2025},
+  note = {R\&amp;R at Journal of Political Economy}
 }</pre></div>
           </article>
 
@@ -457,23 +467,6 @@
   note = {Working paper}
 }</pre></div>
           </article>
-          </div>
-
-          <div class="pub-year-group">
-            <h4>2025</h4>
-
-          <article class="pub-entry" data-topics="ai-econ">
-            <div class="pub-title"><a href="papers/pages/testing-fa-improvability.html">Testing the Fairness-Accuracy Improvability of Algorithms</a></div>
-            <div class="pub-authors"><a href="https://sites.google.com/site/ericjauerbach/">Eric Auerbach</a>, Annie Liang, <a href="https://okuchap.github.io/">Kyohei Okumura</a>, and <a href="https://sites.google.com/site/mtabordmeehan">Max Tabord-Meehan</a></div>
-            <div class="pub-venue">R&amp;R at <strong>Journal of Political Economy</strong></div>
-            <div class="pub-links"><a href="papers/Testing_FA_Improvability.pdf">PDF</a> <a href="#" class="bibtex-toggle" onclick="this.parentElement.nextElementSibling.classList.toggle('open'); return false;">BibTeX</a></div>
-            <div class="bibtex-block"><pre>@unpublished{auerbach2025testing,
-  author = {Eric Auerbach and Annie Liang and Kyohei Okumura and Max Tabord-Meehan},
-  title = {Testing the Fairness-Accuracy Improvability of Algorithms},
-  year = {2025},
-  note = {R\&amp;R at Journal of Political Economy}
-}</pre></div>
-          </article>
 
           <article class="pub-entry" data-topics="ai-econ">
             <div class="pub-title"><a href="papers/pages/value-of-context.html">The Value of Context: Human versus Algorithmic Evaluators</a></div>
@@ -500,10 +493,6 @@
   note = {Working paper}
 }</pre></div>
           </article>
-          </div>
-
-          <div class="pub-year-group">
-            <h4>2021</h4>
 
           <article class="pub-entry" data-topics="ai-econ">
             <div class="pub-title"><a href="papers/pages/games-statisticians.html">Games of Incomplete Information Played By Statisticians</a></div>
@@ -516,7 +505,6 @@
   note = {Working paper}
 }</pre></div>
           </article>
-          </div>
         </div>
 
         <!-- ===== Published Papers ===== -->
@@ -812,7 +800,6 @@
     event.currentTarget.classList.add('active');
 
     var entries = document.querySelectorAll('.pub-entry');
-    var yearGroups = document.querySelectorAll('.pub-year-group');
 
     entries.forEach(function(entry) {
       if (topic === 'all' || entry.dataset.topics.split(' ').indexOf(topic) !== -1) {
@@ -820,11 +807,6 @@
       } else {
         entry.style.display = 'none';
       }
-    });
-
-    yearGroups.forEach(function(group) {
-      var visible = group.querySelectorAll('.pub-entry:not([style*="display: none"])');
-      group.style.display = visible.length ? '' : 'none';
     });
 
     var sections = document.querySelectorAll('.pub-section');

@@ -312,19 +312,6 @@ h2 {
   border-top: 1px solid #ddd;
 }
 
-.pub-year-group {
-  margin-bottom: 36px;
-}
-
-.pub-year-group h3,
-.pub-year-group h4 {
-  font-family: var(--font-serif);
-  font-size: 1.15rem;
-  font-weight: 600;
-  color: var(--color-text-secondary);
-  margin-bottom: 16px;
-}
-
 .pub-entry {
   margin-bottom: 20px;
   padding-left: 0;
