@@ -12,8 +12,8 @@
   <meta property="og:image" content="https://anniehliang.com/mug_AL.jpeg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;1,400;1,600&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
 
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-NB8KF0V001"></script>
@@ -322,202 +322,176 @@
   </script>
 </head>
 <body>
-
-  <!-- ===== Header & Navigation ===== -->
-  <header>
-    <div class="container">
-      <h1><a href="#">Annie Liang</a></h1>
-      <button class="nav-toggle" aria-label="Toggle navigation" onclick="document.querySelector('nav ul').classList.toggle('open')">
-        <span></span><span></span><span></span>
-      </button>
-      <nav aria-label="Main navigation">
-        <ul>
-          <li><a href="#about">About</a></li>
-          <li><a href="#research">Research</a></li>
-          <li><a href="#teaching">Teaching</a></li>
-          <li><a href="#other">Other</a></li>
-          <li><a href="cv.html">CV</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-
-    <!-- ===== About ===== -->
-    <section id="about">
-      <div class="container">
-        <div class="about-header">
-          <div class="about-photo">
-            <img src="mug_AL.jpeg" alt="Annie Liang">
-          </div>
-          <div class="about-info">
-            <h2>Annie Liang</h2>
-            <p class="about-title">Associate Professor of Economics (with tenure)<br>Associate Professor of Computer Science (by courtesy)<br>Northwestern University</p>
-            <div class="about-links" aria-label="External profiles">
-              <a href="cv.html">Curriculum Vitae</a>
-            </div>
-          </div>
-        </div>
-        <div class="about-bio">
-          <p>
-            Annie Liang is an economic theorist with a focus on artificial intelligence and machine learning. Her research spans three areas: the economic and social implications of AI systems, the use of machine learning and other computational tools in economic modeling, and the optimal design and acquisition of information. Her recent work has examined questions such as how to delegate to AI systems whose alignment is unknown, how use of AI "clones" in search impacts welfare, and how to redefine creative ownership in the age of generative AI. More broadly, her research develops conceptual frameworks for understanding how AI and machine learning reshape incentives, information, and economic outcomes.
-          </p>
-          <p>
-            Annie received her S.B. in Mathematics and Economics from MIT and her Ph.D. in Economics from Harvard University, and is a recipient of the NSF CAREER Award. She is currently an Economist in Residence at OpenAI and a co-program chair for the <a href="https://ec27.sigecom.org/">ACM Conference on Economics and Computation (EC ’27)</a>.
-          </p>
+<a href="#research" class="skip">Skip to research</a>
+<div class="page">
+  <aside class="side">
+    <div class="side-inner">
+      <div class="side-id">
+        <img class="photo" src="mug_AL.jpeg" alt="Portrait of Annie Liang">
+        <div>
+          <h1>Annie Liang</h1>
+          <p class="titles"><span>Associate Professor of Economics</span><span>Associate Professor of Computer Science (by courtesy)</span><span class="inst">Northwestern University</span></p>
         </div>
       </div>
+      <nav aria-label="On this page" class="side-nav">
+        <a href="#about" aria-current="true">About</a>
+        <a href="#research">Research</a>
+        <a href="#teaching">Teaching</a>
+        <a href="#other">Other</a>
+      </nav>
+      <div class="contact">
+        <span class="addr">Kellogg Global Hub<br>2211 Campus Drive<br>Evanston, IL 60208</span>
+      </div>
+    </div>
+  </aside>
+
+  <main>
+    <section id="about" class="about">
+      <p>Annie Liang is an economic theorist with a focus on artificial intelligence and machine learning. Her research spans three areas: the economic and social implications of AI systems, the use of machine learning and other computational tools in economic modeling, and the optimal design and acquisition of information.</p>
+      <p>She received her S.B. in Mathematics and Economics from MIT and her Ph.D. in Economics from Harvard, and is a recipient of the NSF CAREER Award. She is an Associate Editor at <i>Econometrica</i> and <i>Theoretical Economics</i>, an Economist in Residence at OpenAI, and a co-program chair for <a href="https://ec27.sigecom.org/">EC ’27</a>.</p>
+      <p class="profile-links bio-links"><a href="cv.html">CV</a><span class="sep" aria-hidden="true">·</span><a href="https://scholar.google.com/citations?user=gquS0PUAAAAJ">Google Scholar</a></p>
     </section>
 
-    <!-- ===== Research ===== -->
     <section id="research">
-      <div class="container">
-        <h2>Research</h2>
-
-        <div class="topic-filters">
-          <button class="filter-btn active" onclick="filterTopic('all')">All</button>
-          <button class="filter-btn" onclick="filterTopic('ai-econ')">AI &amp; Economics</button>
-          <button class="filter-btn" onclick="filterTopic('ml-modeling')">ML for Econ Modeling</button>
-          <button class="filter-btn" onclick="filterTopic('info-acq')">Info Acquisition &amp; Design</button>
-        </div>
-
-        <div id="view-chronological">
-
-        <!-- ===== Working Papers ===== -->
-        <div class="pub-section" id="section-working">
-          <h3 class="section-heading">Working Papers</h3>
-
-          <article class="pub-entry" data-topics="ai-econ info-acq">
-            <div class="pub-title"><a href="papers/pages/ai-alignment.html">Friend or Foe: Delegating to an AI whose Alignment is Unknown</a></div>
-            <div class="pub-authors"><a href="https://economics.mit.edu/people/faculty/drew-fudenberg">Drew Fudenberg</a> and Annie Liang</div>
-            <div class="pub-venue">R&amp;R at <strong>American Economic Review</strong></div>
-            <div class="pub-conf">Extended abstract at EC'26</div>
-            <div class="pub-links"><a href="papers/AI_Alignment.pdf">PDF</a> <a href="#" class="bibtex-toggle" onclick="this.parentElement.nextElementSibling.classList.toggle('open'); return false;">BibTeX</a></div>
-            <div class="bibtex-block"><pre>@unpublished{fudenberg2026friend,
+      <h2>Research</h2>
+      <div class="filters" role="group" aria-label="Filter by topic">
+        <button data-topic="all" aria-pressed="true">All</button>
+        <button data-topic="ai" aria-pressed="false">Artificial Intelligence &amp; Economics</button>
+        <button data-topic="ml" aria-pressed="false">Machine Learning for Economic Modeling</button>
+        <button data-topic="info" aria-pressed="false">Information Acquisition &amp; Design</button>
+      </div>
+<div class="group"><h3>Working Papers</h3><ul><li class="paper" data-topics="ai info"><article>
+<div class="paper-main">
+<h4><a href="papers/pages/ai-alignment.html">Friend or Foe: Delegating to an AI whose Alignment is Unknown</a></h4>
+<div class="authors">with <a class="coauthor" href="https://economics.mit.edu/people/faculty/drew-fudenberg">Drew Fudenberg</a></div><p class="summary">We study how to limit an AI’s authority and the information it sees when the AI may be working for or against its user.</p>
+<div class="links"><a href="papers/AI_Alignment.pdf">PDF<span class="sr-only">: Friend or Foe: Delegating to an AI whose Alignment is Unknown</span></a><button class="bib-toggle" aria-expanded="false" aria-controls="bib-0">BibTeX<span class="sr-only">: Friend or Foe: Delegating to an AI whose Alignment is Unknown</span></button></div>
+<div class="bib" id="bib-0" hidden><pre>@unpublished{fudenberg2026friend,
   author = {Drew Fudenberg and Annie Liang},
   title = {Friend or Foe: Delegating to an {AI} whose Alignment is Unknown},
   year = {2026},
   note = {R\&amp;R at American Economic Review}
-}</pre></div>
-          </article>
-
-          <article class="pub-entry" data-topics="ai-econ">
-            <div class="pub-title"><a href="papers/pages/testing-fa-improvability.html">Testing the Fairness-Accuracy Improvability of Algorithms</a></div>
-            <div class="pub-authors"><a href="https://sites.google.com/site/ericjauerbach/">Eric Auerbach</a>, Annie Liang, <a href="https://okuchap.github.io/">Kyohei Okumura</a>, and <a href="https://sites.google.com/site/mtabordmeehan">Max Tabord-Meehan</a></div>
-            <div class="pub-venue">R&amp;R at <strong>Journal of Political Economy</strong></div>
-            <div class="pub-links"><a href="papers/Testing_FA_Improvability.pdf">PDF</a> <a href="#" class="bibtex-toggle" onclick="this.parentElement.nextElementSibling.classList.toggle('open'); return false;">BibTeX</a></div>
-            <div class="bibtex-block"><pre>@unpublished{auerbach2025testing,
+}</pre><button class="copy">Copy</button></div>
+</div>
+<div class="venue"><div class="rr">Revise &amp; resubmit</div><div class="journal">American Economic Review</div><div class="note">Extended abstract at EC&#x27;26</div><div class="draft">Latest draft: 2026</div></div>
+</article></li>
+<li class="paper" data-topics="ai"><article>
+<div class="paper-main">
+<h4><a href="papers/pages/testing-fa-improvability.html">Testing the Fairness-Accuracy Improvability of Algorithms</a></h4>
+<div class="authors">with <a class="coauthor" href="https://sites.google.com/site/ericjauerbach/">Eric Auerbach</a>, <a class="coauthor" href="https://okuchap.github.io/">Kyohei Okumura</a>, and <a class="coauthor" href="https://sites.google.com/site/mtabordmeehan">Max Tabord-Meehan</a></div><p class="summary">We develop a statistical test for whether an algorithm’s disparate impact across social groups can be lowered without losing accuracy, and apply it to a widely used healthcare algorithm.</p>
+<div class="links"><a href="papers/Testing_FA_Improvability.pdf">PDF<span class="sr-only">: Testing the Fairness-Accuracy Improvability of Algorithms</span></a><button class="bib-toggle" aria-expanded="false" aria-controls="bib-1">BibTeX<span class="sr-only">: Testing the Fairness-Accuracy Improvability of Algorithms</span></button></div>
+<div class="bib" id="bib-1" hidden><pre>@unpublished{auerbach2025testing,
   author = {Eric Auerbach and Annie Liang and Kyohei Okumura and Max Tabord-Meehan},
   title = {Testing the Fairness-Accuracy Improvability of Algorithms},
   year = {2025},
   note = {R\&amp;R at Journal of Political Economy}
-}</pre></div>
-          </article>
-
-          <article class="pub-entry" data-topics="ai-econ">
-            <div class="pub-title"><a href="papers/pages/creative-ownership-ai.html">Creative Ownership in the Age of AI</a></div>
-            <div class="pub-authors">Annie Liang and <a href="http://www.econ.ucla.edu/jay/">Jay Lu</a></div>
-            <div class="pub-conf">Extended abstract at EC'26</div>
-            <div class="pub-links"><a href="papers/Creative_Ownership_AI.pdf">PDF</a> <a href="https://www.youtube.com/watch?v=hkiKPPc6eJQ">Talk</a> <a href="https://tws-gamechanger.libsyn.com/clones-creative-ownership-economics-in-the-age-of-ai-with-annie-liang">Podcast</a> <a href="#" class="bibtex-toggle" onclick="this.parentElement.nextElementSibling.classList.toggle('open'); return false;">BibTeX</a></div>
-            <div class="bibtex-block"><pre>@unpublished{liang2026creative,
+}</pre><button class="copy">Copy</button></div>
+</div>
+<div class="venue"><div class="rr">Revise &amp; resubmit</div><div class="journal">Journal of Political Economy</div><div class="draft">Latest draft: 2025</div></div>
+</article></li>
+<li class="paper" data-topics="ai"><article>
+<div class="paper-main">
+<h4><a href="papers/pages/creative-ownership-ai.html">Creative Ownership in the Age of AI</a></h4>
+<div class="authors">with <a class="coauthor" href="http://www.econ.ucla.edu/jay/">Jay Lu</a></div><p class="summary">We propose a copyright rule for generative AI based on whether an output could have been created without a specific work in its training data, and study what it would allow.</p>
+<div class="links"><a href="papers/Creative_Ownership_AI.pdf">PDF<span class="sr-only">: Creative Ownership in the Age of AI</span></a><a href="https://www.youtube.com/watch?v=hkiKPPc6eJQ">Talk<span class="sr-only">: Creative Ownership in the Age of AI</span></a><a href="https://tws-gamechanger.libsyn.com/clones-creative-ownership-economics-in-the-age-of-ai-with-annie-liang">Podcast<span class="sr-only">: Creative Ownership in the Age of AI</span></a><button class="bib-toggle" aria-expanded="false" aria-controls="bib-2">BibTeX<span class="sr-only">: Creative Ownership in the Age of AI</span></button></div>
+<div class="bib" id="bib-2" hidden><pre>@unpublished{liang2026creative,
   author = {Annie Liang and Jay Lu},
   title = {Creative Ownership in the Age of {AI}},
   year = {2026},
   note = {Working paper}
-}</pre></div>
-          </article>
-
-          <article class="pub-entry" data-topics="ai-econ">
-            <div class="pub-title"><a href="papers/pages/turing-test.html">Human or Machine? Assessing AI's Ability to Generate Game-Theory Questions</a></div>
-            <div class="pub-authors"><a href="https://bengolub.net/">Benjamin Golub</a>, Annie Liang, and <a href="https://faculty.wcas.northwestern.edu/msi661/">Marciano Siniscalchi</a></div>
-            <div class="pub-conf">Extended abstract at EC'26</div>
-            <div class="pub-links"><a href="papers/Turing_Test.pdf">PDF</a> <a href="#" class="bibtex-toggle" onclick="this.parentElement.nextElementSibling.classList.toggle('open'); return false;">BibTeX</a></div>
-            <div class="bibtex-block"><pre>@unpublished{golub2026human,
+}</pre><button class="copy">Copy</button></div>
+</div>
+<div class="venue"><div class="note">Extended abstract at EC&#x27;26</div><div class="draft">Latest draft: 2026</div></div>
+</article></li>
+<li class="paper" data-topics="ai"><article>
+<div class="paper-main">
+<h4><a href="papers/pages/turing-test.html">Human or Machine? Assessing AI&#x27;s Ability to Generate Game-Theory Questions</a></h4>
+<div class="authors">with <a class="coauthor" href="https://bengolub.net/">Benjamin Golub</a> and <a class="coauthor" href="https://faculty.wcas.northwestern.edu/msi661/">Marciano Siniscalchi</a></div><p class="summary">We test how well AI can write original problems, not just solve them, by asking experts to distinguish AI-written game-theory questions from ones written by professors.</p>
+<div class="links"><a href="papers/Turing_Test.pdf">PDF<span class="sr-only">: Human or Machine? Assessing AI&#x27;s Ability to Generate Game-Theory Questions</span></a><button class="bib-toggle" aria-expanded="false" aria-controls="bib-3">BibTeX<span class="sr-only">: Human or Machine? Assessing AI&#x27;s Ability to Generate Game-Theory Questions</span></button></div>
+<div class="bib" id="bib-3" hidden><pre>@unpublished{golub2026human,
   author = {Benjamin Golub and Annie Liang and Marciano Siniscalchi},
-  title = {Human or Machine? {A}ssessing {AI}'s Ability to Generate Game-Theory Questions},
+  title = {Human or Machine? {A}ssessing {AI}&#x27;s Ability to Generate Game-Theory Questions},
   year = {2026},
   note = {Working paper}
-}</pre></div>
-          </article>
-
-          <article class="pub-entry" data-topics="ml-modeling">
-            <div class="pub-title"><a href="papers/pages/llm-measure.html">How Well Do LLMs Predict Human Behavior? A Measure of their Pretrained Knowledge</a></div>
-            <div class="pub-authors"><a href="https://www.waynegao.com/">Wayne Gao</a>, <a href="https://sukjinhan.com/">Sukjin Han</a>, and Annie Liang</div>
-            <div class="pub-conf">Extended abstract at EC'26</div>
-            <div class="pub-links"><a href="papers/LLM_Measure.pdf">PDF</a> <a href="#" class="bibtex-toggle" onclick="this.parentElement.nextElementSibling.classList.toggle('open'); return false;">BibTeX</a></div>
-            <div class="bibtex-block"><pre>@unpublished{gao2026llm,
+}</pre><button class="copy">Copy</button></div>
+</div>
+<div class="venue"><div class="note">Extended abstract at EC&#x27;26</div><div class="draft">Latest draft: 2026</div></div>
+</article></li>
+<li class="paper" data-topics="ml"><article>
+<div class="paper-main">
+<h4><a href="papers/pages/llm-measure.html">How Well Do LLMs Predict Human Behavior? A Measure of their Pretrained Knowledge</a></h4>
+<div class="authors">with <a class="coauthor" href="https://www.waynegao.com/">Wayne Gao</a> and <a class="coauthor" href="https://sukjinhan.com/">Sukjin Han</a></div><p class="summary">We measure how much large language models already know about human behavior by how much real-world data a model trained from scratch would need to match their predictions.</p>
+<div class="links"><a href="papers/LLM_Measure.pdf">PDF<span class="sr-only">: How Well Do LLMs Predict Human Behavior? A Measure of their Pretrained Knowledge</span></a><button class="bib-toggle" aria-expanded="false" aria-controls="bib-4">BibTeX<span class="sr-only">: How Well Do LLMs Predict Human Behavior? A Measure of their Pretrained Knowledge</span></button></div>
+<div class="bib" id="bib-4" hidden><pre>@unpublished{gao2026llm,
   author = {Wayne Gao and Sukjin Han and Annie Liang},
   title = {How Well Do {LLMs} Predict Human Behavior? {A} Measure of their Pretrained Knowledge},
   year = {2026},
   note = {Working paper}
-}</pre></div>
-          </article>
-
-          <article class="pub-entry" data-topics="ai-econ">
-            <div class="pub-title"><a href="papers/pages/ai-clones.html">Artificial Intelligence Clones</a></div>
-            <div class="pub-authors">Annie Liang</div>
-            <div class="pub-conf">Extended abstract at EC'25</div>
-            <div class="pub-links"><a href="papers/AI_Clones.pdf">PDF</a> <a href="https://www.youtube.com/watch?v=hkiKPPc6eJQ">Talk</a> <a href="https://tws-gamechanger.libsyn.com/clones-creative-ownership-economics-in-the-age-of-ai-with-annie-liang">Podcast</a> <a href="#" class="bibtex-toggle" onclick="this.parentElement.nextElementSibling.classList.toggle('open'); return false;">BibTeX</a></div>
-            <div class="bibtex-block"><pre>@unpublished{liang2026clones,
+}</pre><button class="copy">Copy</button></div>
+</div>
+<div class="venue"><div class="note">Extended abstract at EC&#x27;26</div><div class="draft">Latest draft: 2026</div></div>
+</article></li>
+<li class="paper" data-topics="ai"><article>
+<div class="paper-main">
+<h4><a href="papers/pages/ai-clones.html">Artificial Intelligence Clones</a></h4>
+<p class="summary">I study searching for matches using AI representations of people, weighing the ability to screen far more candidates against how imperfectly those representations capture the real person.</p>
+<div class="links"><a href="papers/AI_Clones.pdf">PDF<span class="sr-only">: Artificial Intelligence Clones</span></a><a href="https://www.youtube.com/watch?v=hkiKPPc6eJQ">Talk<span class="sr-only">: Artificial Intelligence Clones</span></a><a href="https://tws-gamechanger.libsyn.com/clones-creative-ownership-economics-in-the-age-of-ai-with-annie-liang">Podcast<span class="sr-only">: Artificial Intelligence Clones</span></a><button class="bib-toggle" aria-expanded="false" aria-controls="bib-5">BibTeX<span class="sr-only">: Artificial Intelligence Clones</span></button></div>
+<div class="bib" id="bib-5" hidden><pre>@unpublished{liang2026clones,
   author = {Annie Liang},
   title = {Artificial Intelligence Clones},
   year = {2026},
   note = {Working paper}
-}</pre></div>
-          </article>
-
-          <article class="pub-entry" data-topics="ai-econ">
-            <div class="pub-title"><a href="papers/pages/value-of-context.html">The Value of Context: Human versus Algorithmic Evaluators</a></div>
-            <div class="pub-authors"><a href="https://sites.northwestern.edu/andreiiakovlev/">Andrei Iakovlev</a> and Annie Liang</div>
-            <div class="pub-conf">Extended abstract at EC'25</div>
-            <div class="pub-links"><a href="papers/Value_of_Context.pdf">PDF</a> <a href="#" class="bibtex-toggle" onclick="this.parentElement.nextElementSibling.classList.toggle('open'); return false;">BibTeX</a></div>
-            <div class="bibtex-block"><pre>@unpublished{iakovlev2025value,
+}</pre><button class="copy">Copy</button></div>
+</div>
+<div class="venue"><div class="note">Extended abstract at EC&#x27;25</div><div class="draft">Latest draft: 2026</div></div>
+</article></li>
+<li class="paper" data-topics="ai"><article>
+<div class="paper-main">
+<h4><a href="papers/pages/value-of-context.html">The Value of Context: Human versus Algorithmic Evaluators</a></h4>
+<div class="authors">with <a class="coauthor" href="https://sites.northwestern.edu/andreiiakovlev/">Andrei Iakovlev</a></div><p class="summary">We compare human evaluators, who can tailor what they look at to each person’s context, with algorithms that evaluate everyone using the same fixed checklist.</p>
+<div class="links"><a href="papers/Value_of_Context.pdf">PDF<span class="sr-only">: The Value of Context: Human versus Algorithmic Evaluators</span></a><button class="bib-toggle" aria-expanded="false" aria-controls="bib-6">BibTeX<span class="sr-only">: The Value of Context: Human versus Algorithmic Evaluators</span></button></div>
+<div class="bib" id="bib-6" hidden><pre>@unpublished{iakovlev2025value,
   author = {Andrei Iakovlev and Annie Liang},
   title = {The Value of Context: Human versus Algorithmic Evaluators},
   year = {2025},
   note = {Working paper}
-}</pre></div>
-          </article>
-
-          <article class="pub-entry" data-topics="ml-modeling">
-            <div class="pub-title"><a href="papers/pages/theory-transfer.html">The Transfer Performance of Economic Models</a></div>
-            <div class="pub-authors"><a href="https://economics.mit.edu/people/faculty/isaiah-andrews">Isaiah Andrews</a>, <a href="https://economics.mit.edu/people/faculty/drew-fudenberg">Drew Fudenberg</a>, <a href="https://lihualei71.github.io/">Lihua Lei</a>, Annie Liang, and <a href="https://chaofengwu.github.io/">Chaofeng Wu</a></div>
-            <div class="pub-conf">Extended abstract at EC'25</div>
-            <div class="pub-links"><a href="papers/Theory_Transfer.pdf">PDF</a> <a href="https://www.youtube.com/watch?v=-I5clRTHKv4">Talk</a> <a href="#" class="bibtex-toggle" onclick="this.parentElement.nextElementSibling.classList.toggle('open'); return false;">BibTeX</a></div>
-            <div class="bibtex-block"><pre>@unpublished{andrews2025transfer,
+}</pre><button class="copy">Copy</button></div>
+</div>
+<div class="venue"><div class="note">Extended abstract at EC&#x27;25</div><div class="draft">Latest draft: 2025</div></div>
+</article></li>
+<li class="paper" data-topics="ml"><article>
+<div class="paper-main">
+<h4><a href="papers/pages/theory-transfer.html">The Transfer Performance of Economic Models</a></h4>
+<div class="authors">with <a class="coauthor" href="https://economics.mit.edu/people/faculty/isaiah-andrews">Isaiah Andrews</a>, <a class="coauthor" href="https://economics.mit.edu/people/faculty/drew-fudenberg">Drew Fudenberg</a>, <a class="coauthor" href="https://lihualei71.github.io/">Lihua Lei</a>, and <a class="coauthor" href="https://chaofengwu.github.io/">Chaofeng Wu</a></div><p class="summary">We develop statistical forecast intervals for how well a model predicts in a new setting, and use them to compare economic models with machine learning algorithms.</p>
+<div class="links"><a href="papers/Theory_Transfer.pdf">PDF<span class="sr-only">: The Transfer Performance of Economic Models</span></a><a href="https://www.youtube.com/watch?v=-I5clRTHKv4">Talk<span class="sr-only">: The Transfer Performance of Economic Models</span></a><button class="bib-toggle" aria-expanded="false" aria-controls="bib-7">BibTeX<span class="sr-only">: The Transfer Performance of Economic Models</span></button></div>
+<div class="bib" id="bib-7" hidden><pre>@unpublished{andrews2025transfer,
   author = {Isaiah Andrews and Drew Fudenberg and Lihua Lei and Annie Liang and Chaofeng Wu},
   title = {The Transfer Performance of Economic Models},
   year = {2025},
   note = {Working paper}
-}</pre></div>
-          </article>
-
-          <article class="pub-entry" data-topics="ai-econ">
-            <div class="pub-title"><a href="papers/pages/games-statisticians.html">Games of Incomplete Information Played By Statisticians</a></div>
-            <div class="pub-authors">Annie Liang</div>
-            <div class="pub-links"><a href="papers/GamesStatisticians.pdf">PDF</a> <a href="#" class="bibtex-toggle" onclick="this.parentElement.nextElementSibling.classList.toggle('open'); return false;">BibTeX</a></div>
-            <div class="bibtex-block"><pre>@unpublished{liang2021games,
+}</pre><button class="copy">Copy</button></div>
+</div>
+<div class="venue"><div class="note">Extended abstract at EC&#x27;25</div><div class="draft">Latest draft: 2025</div></div>
+</article></li>
+<li class="paper" data-topics="ai"><article>
+<div class="paper-main">
+<h4><a href="papers/pages/games-statisticians.html">Games of Incomplete Information Played by Statisticians</a></h4>
+<p class="summary">I study strategic situations where people see the same data but draw different conclusions, and ask how the amount of data and complexity of the problem shape what outcomes are plausible.</p>
+<div class="links"><a href="papers/GamesStatisticians.pdf">PDF<span class="sr-only">: Games of Incomplete Information Played by Statisticians</span></a><button class="bib-toggle" aria-expanded="false" aria-controls="bib-8">BibTeX<span class="sr-only">: Games of Incomplete Information Played by Statisticians</span></button></div>
+<div class="bib" id="bib-8" hidden><pre>@unpublished{liang2021games,
   author = {Annie Liang},
   title = {Games of Incomplete Information Played by Statisticians},
   year = {2021},
   note = {Working paper}
-}</pre></div>
-          </article>
-        </div>
-
-        <!-- ===== Published Papers ===== -->
-        <div class="pub-section" id="section-published">
-          <h3 class="section-heading">Published Papers</h3>
-
-            <article class="pub-entry" data-topics="ai-econ info-acq">
-              <div class="pub-title"><a href="papers/pages/fa-frontier.html">Algorithm Design: A Fairness-Accuracy Frontier</a></div>
-              <div class="pub-authors">Annie Liang, <a href="http://www.econ.ucla.edu/jay/">Jay Lu</a>, <a href="https://www.xiaoshengmu.com/">Xiaosheng Mu</a>, and <a href="https://okuchap.github.io/">Kyohei Okumura</a></div>
-              <div class="pub-venue"><strong>Journal of Political Economy</strong>, 2026</div>
-              <div class="pub-conf">Extended abstract at EC'22</div>
-              <div class="pub-links"><a href="papers/FA_Frontier.pdf">PDF</a> <a href="slides/slides_AlgoFairness.pdf">Slides</a> <a href="https://www.youtube.com/watch?v=ypURe0ifzHs">Talk</a> <a href="#" class="bibtex-toggle" onclick="this.parentElement.nextElementSibling.classList.toggle('open'); return false;">BibTeX</a></div>
-              <div class="bibtex-block"><pre>@article{liang2026fairness,
+}</pre><button class="copy">Copy</button></div>
+</div>
+<div class="venue"><div class="draft">Latest draft: 2021</div></div>
+</article></li></ul></div>
+<div class="group"><h3>Published Papers</h3><ul><li class="paper" data-topics="ai info"><article>
+<div class="paper-main">
+<h4><a href="papers/pages/fa-frontier.html">Algorithm Design: A Fairness-Accuracy Frontier</a></h4>
+<div class="authors">with <a class="coauthor" href="http://www.econ.ucla.edu/jay/">Jay Lu</a>, <a class="coauthor" href="https://www.xiaoshengmu.com/">Xiaosheng Mu</a>, and <a class="coauthor" href="https://okuchap.github.io/">Kyohei Okumura</a></div><p class="summary">We study how an algorithm’s inputs shape the tradeoff between fairness and accuracy, and what that means for restricting what information it can use.</p>
+<div class="links"><a href="papers/FA_Frontier.pdf">PDF<span class="sr-only">: Algorithm Design: A Fairness-Accuracy Frontier</span></a><a href="slides/slides_AlgoFairness.pdf">Slides<span class="sr-only">: Algorithm Design: A Fairness-Accuracy Frontier</span></a><a href="https://www.youtube.com/watch?v=ypURe0ifzHs">Talk<span class="sr-only">: Algorithm Design: A Fairness-Accuracy Frontier</span></a><button class="bib-toggle" aria-expanded="false" aria-controls="bib-9">BibTeX<span class="sr-only">: Algorithm Design: A Fairness-Accuracy Frontier</span></button></div>
+<div class="bib" id="bib-9" hidden><pre>@article{liang2026fairness,
   author = {Annie Liang and Jay Lu and Xiaosheng Mu and Kyohei Okumura},
   title = {Algorithm Design: A Fairness-Accuracy Frontier},
   journal = {Journal of Political Economy},
@@ -526,15 +500,16 @@
   pages = {1401--1467},
   year = {2026},
   doi = {10.1086/739826}
-}</pre></div>
-            </article>
-
-            <article class="pub-entry" data-topics="ml-modeling">
-              <div class="pub-title"><a href="papers/pages/jel.html">Using Machine Learning to Generate, Clarify, and Improve Economic Models</a></div>
-              <div class="pub-authors">Annie Liang</div>
-              <div class="pub-venue"><strong>Journal of Economic Literature</strong>, 2026</div>
-              <div class="pub-links"><a href="papers/JEL.pdf">PDF</a> <a href="https://www.youtube.com/watch?v=pYNHxQ7DvgY">Talk</a> <a href="#" class="bibtex-toggle" onclick="this.parentElement.nextElementSibling.classList.toggle('open'); return false;">BibTeX</a></div>
-              <div class="bibtex-block"><pre>@article{liang2026using,
+}</pre><button class="copy">Copy</button></div>
+</div>
+<div class="venue"><div class="journal">Journal of Political Economy</div><div>2026</div><div class="note">Extended abstract at EC&#x27;22</div></div>
+</article></li>
+<li class="paper" data-topics="ml"><article>
+<div class="paper-main">
+<h4><a href="papers/pages/jel.html">Using Machine Learning to Generate, Clarify, and Improve Economic Models</a></h4>
+<p class="summary">I survey how machine learning, including large language models, can help economists build models that explain human behavior rather than merely predict it.</p>
+<div class="links"><a href="papers/JEL.pdf">PDF<span class="sr-only">: Using Machine Learning to Generate, Clarify, and Improve Economic Models</span></a><a href="https://www.youtube.com/watch?v=pYNHxQ7DvgY">Talk<span class="sr-only">: Using Machine Learning to Generate, Clarify, and Improve Economic Models</span></a><button class="bib-toggle" aria-expanded="false" aria-controls="bib-10">BibTeX<span class="sr-only">: Using Machine Learning to Generate, Clarify, and Improve Economic Models</span></button></div>
+<div class="bib" id="bib-10" hidden><pre>@article{liang2026using,
   author = {Annie Liang},
   title = {Using Machine Learning to Generate, Clarify, and Improve Economic Models},
   journal = {Journal of Economic Literature},
@@ -543,30 +518,30 @@
   pages = {1314--1347},
   year = {2026},
   doi = {10.1257/jel.20261783}
-}</pre></div>
-            </article>
-
-            <article class="pub-entry" data-topics="ml-modeling">
-              <div class="pub-title"><a href="papers/pages/measuring-restrictiveness.html">How Flexible is that Functional Form? Quantifying the Restrictiveness of Theories</a></div>
-              <div class="pub-authors"><a href="https://economics.mit.edu/people/faculty/drew-fudenberg">Drew Fudenberg</a>, <a href="https://www.waynegao.com/">Wayne Gao</a>, and Annie Liang</div>
-              <div class="pub-venue"><strong>Review of Economics and Statistics</strong>, 2026</div>
-              <div class="pub-conf">Extended abstract at EC'21 — Exemplary AI and Computation Track Paper</div>
-              <div class="pub-links"><a href="papers/Measuring_Restrictiveness.pdf">PDF</a> <a href="slides/slides_Restrictiveness.pdf">Slides</a> <a href="https://www.youtube.com/watch?v=RwX3fiAUOBA">Talk</a> <a href="#" class="bibtex-toggle" onclick="this.parentElement.nextElementSibling.classList.toggle('open'); return false;">BibTeX</a></div>
-              <div class="bibtex-block"><pre>@article{fudenberg2026flexible,
+}</pre><button class="copy">Copy</button></div>
+</div>
+<div class="venue"><div class="journal">Journal of Economic Literature</div><div>2026</div></div>
+</article></li>
+<li class="paper" data-topics="ml"><article>
+<div class="paper-main">
+<h4><a href="papers/pages/measuring-restrictiveness.html">How Flexible is that Functional Form? Quantifying the Restrictiveness of Theories</a></h4>
+<div class="authors">with <a class="coauthor" href="https://economics.mit.edu/people/faculty/drew-fudenberg">Drew Fudenberg</a> and <a class="coauthor" href="https://www.waynegao.com/">Wayne Gao</a></div><p class="summary">We propose testing economic theories on synthetic data to measure how much they actually rule out, separating informative models from ones flexible enough to fit almost anything.</p>
+<div class="links"><a href="papers/Measuring_Restrictiveness.pdf">PDF<span class="sr-only">: How Flexible is that Functional Form? Quantifying the Restrictiveness of Theories</span></a><a href="slides/slides_Restrictiveness.pdf">Slides<span class="sr-only">: How Flexible is that Functional Form? Quantifying the Restrictiveness of Theories</span></a><a href="https://www.youtube.com/watch?v=RwX3fiAUOBA">Talk<span class="sr-only">: How Flexible is that Functional Form? Quantifying the Restrictiveness of Theories</span></a><button class="bib-toggle" aria-expanded="false" aria-controls="bib-11">BibTeX<span class="sr-only">: How Flexible is that Functional Form? Quantifying the Restrictiveness of Theories</span></button></div>
+<div class="bib" id="bib-11" hidden><pre>@article{fudenberg2026flexible,
   author = {Drew Fudenberg and Wayne Gao and Annie Liang},
   title = {How Flexible is that Functional Form? {Q}uantifying the Restrictiveness of Theories},
   journal = {Review of Economics and Statistics},
   year = {2026}
-}</pre></div>
-            </article>
-
-            <article class="pub-entry" data-topics="ai-econ">
-              <div class="pub-title"><a href="papers/pages/data-and-incentives.html">Data and Incentives</a></div>
-              <div class="pub-authors">Annie Liang and <a href="https://www.erikrmadsen.com/">Erik Madsen</a></div>
-              <div class="pub-venue"><strong>Theoretical Economics</strong>, 2024</div>
-              <div class="pub-conf">Extended abstract at EC'20</div>
-              <div class="pub-links"><a href="papers/Data and Incentives.pdf">PDF</a> <a href="slides/slides_DataIncentives.pdf">Slides</a> <a href="https://www.youtube.com/watch?v=H6wS001_dsA">Talk</a> <a href="#" class="bibtex-toggle" onclick="this.parentElement.nextElementSibling.classList.toggle('open'); return false;">BibTeX</a></div>
-              <div class="bibtex-block"><pre>@article{liang2024data,
+}</pre><button class="copy">Copy</button></div>
+</div>
+<div class="venue"><div class="journal">Review of Economics and Statistics</div><div>2026</div><div class="note">Extended abstract at EC&#x27;21 — Exemplary AI and Computation Track Paper</div></div>
+</article></li>
+<li class="paper" data-topics="ai"><article>
+<div class="paper-main">
+<h4><a href="papers/pages/data-and-incentives.html">Data and Incentives</a></h4>
+<div class="authors">with <a class="coauthor" href="https://www.erikrmadsen.com/">Erik Madsen</a></div><p class="summary">We study how new personal data changes people’s incentives to exert effort when markets judge them by their performance, and who ends up better or worse off.</p>
+<div class="links"><a href="papers/Data%20and%20Incentives.pdf">PDF<span class="sr-only">: Data and Incentives</span></a><a href="slides/slides_DataIncentives.pdf">Slides<span class="sr-only">: Data and Incentives</span></a><a href="https://www.youtube.com/watch?v=H6wS001_dsA">Talk<span class="sr-only">: Data and Incentives</span></a><button class="bib-toggle" aria-expanded="false" aria-controls="bib-12">BibTeX<span class="sr-only">: Data and Incentives</span></button></div>
+<div class="bib" id="bib-12" hidden><pre>@article{liang2024data,
   author = {Annie Liang and Erik Madsen},
   title = {Data and Incentives},
   journal = {Theoretical Economics},
@@ -574,31 +549,32 @@
   number = {1},
   pages = {407--448},
   year = {2024}
-}</pre></div>
-            </article>
-
-            <article class="pub-entry" data-topics="ai-econ">
-              <div class="pub-title"><a href="papers/pages/algorithmic-fairness-social-welfare.html">Algorithmic Fairness and Social Welfare</a></div>
-              <div class="pub-authors">Annie Liang and <a href="http://www.econ.ucla.edu/jay/">Jay Lu</a></div>
-              <div class="pub-venue"><strong>AEA Papers &amp; Proceedings</strong>, 2024</div>
-              <div class="pub-links"><a href="papers/Algorithmic-Fairness-Social-Welfare.pdf">PDF</a> <a href="#" class="bibtex-toggle" onclick="this.parentElement.nextElementSibling.classList.toggle('open'); return false;">BibTeX</a></div>
-              <div class="bibtex-block"><pre>@article{liang2024fairness,
+}</pre><button class="copy">Copy</button></div>
+</div>
+<div class="venue"><div class="journal">Theoretical Economics</div><div>2024</div><div class="note">Extended abstract at EC&#x27;20</div></div>
+</article></li>
+<li class="paper" data-topics="ai"><article>
+<div class="paper-main">
+<h4><a href="papers/pages/algorithmic-fairness-social-welfare.html">Algorithmic Fairness and Social Welfare</a></h4>
+<div class="authors">with <a class="coauthor" href="http://www.econ.ucla.edu/jay/">Jay Lu</a></div><p class="summary">We compare two ideas of fairness—treating demographic groups equally versus designing rules people would choose without knowing their own place in society—and connect them in one framework.</p>
+<div class="links"><a href="papers/Algorithmic-Fairness-Social-Welfare.pdf">PDF<span class="sr-only">: Algorithmic Fairness and Social Welfare</span></a><button class="bib-toggle" aria-expanded="false" aria-controls="bib-13">BibTeX<span class="sr-only">: Algorithmic Fairness and Social Welfare</span></button></div>
+<div class="bib" id="bib-13" hidden><pre>@article{liang2024fairness,
   author = {Annie Liang and Jay Lu},
   title = {Algorithmic Fairness and Social Welfare},
   journal = {AEA Papers and Proceedings},
   volume = {114},
   pages = {628--632},
   year = {2024}
-}</pre></div>
-            </article>
-
-            <article class="pub-entry" data-topics="ml-modeling">
-              <div class="pub-title"><a href="papers/pages/measuring-completeness.html">Measuring the Completeness of Economic Models</a></div>
-              <div class="pub-authors"><a href="https://economics.mit.edu/people/faculty/drew-fudenberg">Drew Fudenberg</a>, <a href="http://www.cs.cornell.edu/home/kleinber/">Jon Kleinberg</a>, Annie Liang, and <a href="https://www.chicagobooth.edu/faculty/directory/m/sendhil-mullainathan">Sendhil Mullainathan</a></div>
-              <div class="pub-venue"><strong>Journal of Political Economy</strong>, 2022</div>
-              <div class="pub-conf">Extended abstract at EC'17</div>
-              <div class="pub-links"><a href="papers/Measuring_Completeness.pdf">PDF</a> <a href="https://www.youtube.com/watch?v=8bJKzd3nwGs">Talk</a> <a href="#" class="bibtex-toggle" onclick="this.parentElement.nextElementSibling.classList.toggle('open'); return false;">BibTeX</a></div>
-              <div class="bibtex-block"><pre>@article{fudenberg2022measuring,
+}</pre><button class="copy">Copy</button></div>
+</div>
+<div class="venue"><div class="journal">AEA Papers &amp; Proceedings</div><div>2024</div></div>
+</article></li>
+<li class="paper" data-topics="ml"><article>
+<div class="paper-main">
+<h4><a href="papers/pages/measuring-completeness.html">Measuring the Completeness of Economic Models</a></h4>
+<div class="authors">with <a class="coauthor" href="https://economics.mit.edu/people/faculty/drew-fudenberg">Drew Fudenberg</a>, <a class="coauthor" href="http://www.cs.cornell.edu/home/kleinber/">Jon Kleinberg</a>, and <a class="coauthor" href="https://www.chicagobooth.edu/faculty/directory/m/sendhil-mullainathan">Sendhil Mullainathan</a></div><p class="summary">We use machine learning as a benchmark to measure how much of the predictable pattern in behavior an economic model captures, and how much room is left to improve it.</p>
+<div class="links"><a href="papers/Measuring_Completeness.pdf">PDF<span class="sr-only">: Measuring the Completeness of Economic Models</span></a><a href="https://www.youtube.com/watch?v=8bJKzd3nwGs">Talk<span class="sr-only">: Measuring the Completeness of Economic Models</span></a><button class="bib-toggle" aria-expanded="false" aria-controls="bib-14">BibTeX<span class="sr-only">: Measuring the Completeness of Economic Models</span></button></div>
+<div class="bib" id="bib-14" hidden><pre>@article{fudenberg2022measuring,
   author = {Drew Fudenberg and Jon Kleinberg and Annie Liang and Sendhil Mullainathan},
   title = {Measuring the Completeness of Economic Models},
   journal = {Journal of Political Economy},
@@ -606,22 +582,16 @@
   number = {4},
   pages = {956--990},
   year = {2022}
-}</pre></div>
-            </article>
-
-            <article class="pub-entry" data-topics="info-acq">
-              <div class="pub-title"><a href="papers/pages/dynamically-aggregating.html">Dynamically Aggregating Diverse Information</a></div>
-              <div class="pub-authors">Annie Liang, <a href="https://www.xiaoshengmu.com/">Xiaosheng Mu</a>, and <a href="http://research.microsoft.com/en-us/um/people/vasy/">Vasilis Syrgkanis</a></div>
-              <div class="pub-venue"><strong>Econometrica</strong>, 2022</div>
-              <div class="pub-conf">Extended abstract at EC'21</div>
-              <div class="pub-links">
-                <a href="papers/Dynamically Aggregating Diverse Information.pdf">PDF</a>
-                <a href="online appendices/OA-Dynamically Aggregating Diverse Information.pdf">Online Appendix</a>
-                <a href="slides/slides_DynamicInfo.pdf">Slides</a>
-                <a href="https://www.youtube.com/watch?v=N6heMZI9D4s">Talk</a>
-                <a href="#" class="bibtex-toggle" onclick="this.parentElement.nextElementSibling.classList.toggle('open'); return false;">BibTeX</a>
-              </div>
-              <div class="bibtex-block"><pre>@article{liang2022dynamically,
+}</pre><button class="copy">Copy</button></div>
+</div>
+<div class="venue"><div class="journal">Journal of Political Economy</div><div>2022</div><div class="note">Extended abstract at EC&#x27;17</div></div>
+</article></li>
+<li class="paper" data-topics="info"><article>
+<div class="paper-main">
+<h4><a href="papers/pages/dynamically-aggregating.html">Dynamically Aggregating Diverse Information</a></h4>
+<div class="authors">with <a class="coauthor" href="https://www.xiaoshengmu.com/">Xiaosheng Mu</a> and <a class="coauthor" href="http://research.microsoft.com/en-us/um/people/vasy/">Vasilis Syrgkanis</a></div><p class="summary">We study how to divide attention across multiple information sources over time, and when to stop gathering evidence and act.</p>
+<div class="links"><a href="papers/Dynamically%20Aggregating%20Diverse%20Information.pdf">PDF<span class="sr-only">: Dynamically Aggregating Diverse Information</span></a><a href="online%20appendices/OA-Dynamically%20Aggregating%20Diverse%20Information.pdf">Online Appendix<span class="sr-only">: Dynamically Aggregating Diverse Information</span></a><a href="slides/slides_DynamicInfo.pdf">Slides<span class="sr-only">: Dynamically Aggregating Diverse Information</span></a><a href="https://www.youtube.com/watch?v=N6heMZI9D4s">Talk<span class="sr-only">: Dynamically Aggregating Diverse Information</span></a><button class="bib-toggle" aria-expanded="false" aria-controls="bib-15">BibTeX<span class="sr-only">: Dynamically Aggregating Diverse Information</span></button></div>
+<div class="bib" id="bib-15" hidden><pre>@article{liang2022dynamically,
   author = {Annie Liang and Xiaosheng Mu and Vasilis Syrgkanis},
   title = {Dynamically Aggregating Diverse Information},
   journal = {Econometrica},
@@ -629,15 +599,16 @@
   number = {1},
   pages = {47--80},
   year = {2022}
-}</pre></div>
-            </article>
-
-            <article class="pub-entry" data-topics="ml-modeling">
-              <div class="pub-title"><a href="papers/pages/ml-theories.html">Machine Learning for Evaluating and Improving Theories</a></div>
-              <div class="pub-authors"><a href="https://economics.mit.edu/people/faculty/drew-fudenberg">Drew Fudenberg</a> and Annie Liang</div>
-              <div class="pub-venue"><strong>ACM SIGecom Exchanges</strong>, 2020</div>
-              <div class="pub-links"><a href="papers/MLTheories.pdf">PDF</a> <a href="#" class="bibtex-toggle" onclick="this.parentElement.nextElementSibling.classList.toggle('open'); return false;">BibTeX</a></div>
-              <div class="bibtex-block"><pre>@article{fudenberg2020machine,
+}</pre><button class="copy">Copy</button></div>
+</div>
+<div class="venue"><div class="journal">Econometrica</div><div>2022</div><div class="note">Extended abstract at EC&#x27;21</div></div>
+</article></li>
+<li class="paper" data-topics="ml"><article>
+<div class="paper-main">
+<h4><a href="papers/pages/ml-theories.html">Machine Learning for Evaluating and Improving Theories</a></h4>
+<div class="authors">with <a class="coauthor" href="https://economics.mit.edu/people/faculty/drew-fudenberg">Drew Fudenberg</a></div><p class="summary">We summarize our work using machine learning alongside economic theory to test models, spot patterns they miss, and design better experiments.</p>
+<div class="links"><a href="papers/MLTheories.pdf">PDF<span class="sr-only">: Machine Learning for Evaluating and Improving Theories</span></a><button class="bib-toggle" aria-expanded="false" aria-controls="bib-16">BibTeX<span class="sr-only">: Machine Learning for Evaluating and Improving Theories</span></button></div>
+<div class="bib" id="bib-16" hidden><pre>@article{fudenberg2020machine,
   author = {Drew Fudenberg and Annie Liang},
   title = {Machine Learning for Evaluating and Improving Theories},
   journal = {ACM SIGecom Exchanges},
@@ -645,16 +616,16 @@
   number = {1},
   pages = {4--11},
   year = {2020}
-}</pre></div>
-            </article>
-
-            <article class="pub-entry" data-topics="info-acq">
-              <div class="pub-title"><a href="papers/pages/learning-traps.html">Complementary Information and Learning Traps</a></div>
-              <div class="pub-authors">Annie Liang and <a href="https://www.xiaoshengmu.com/">Xiaosheng Mu</a></div>
-              <div class="pub-venue"><strong>The Quarterly Journal of Economics</strong>, 2020</div>
-              <div class="pub-conf">Extended abstract at EC'18</div>
-              <div class="pub-links"><a href="papers/LearningTraps.pdf">PDF</a> <a href="online appendices/OA-LearningTraps.pdf">Online Appendix</a> <a href="slides/slides_LearningTraps.pdf">Slides</a> <a href="https://www.youtube.com/watch?v=pq-qn5nSH2Q">Talk</a> <a href="#" class="bibtex-toggle" onclick="this.parentElement.nextElementSibling.classList.toggle('open'); return false;">BibTeX</a></div>
-              <div class="bibtex-block"><pre>@article{liang2020complementary,
+}</pre><button class="copy">Copy</button></div>
+</div>
+<div class="venue"><div class="journal">ACM SIGecom Exchanges</div><div>2020</div></div>
+</article></li>
+<li class="paper" data-topics="info"><article>
+<div class="paper-main">
+<h4><a href="papers/pages/learning-traps.html">Complementary Information and Learning Traps</a></h4>
+<div class="authors">with <a class="coauthor" href="https://www.xiaoshengmu.com/">Xiaosheng Mu</a></div><p class="summary">We study how societies learn across generations when different sources of information complement each other, and why communities sometimes get stuck relying on inferior ones.</p>
+<div class="links"><a href="papers/LearningTraps.pdf">PDF<span class="sr-only">: Complementary Information and Learning Traps</span></a><a href="online%20appendices/OA-LearningTraps.pdf">Online Appendix<span class="sr-only">: Complementary Information and Learning Traps</span></a><a href="slides/slides_LearningTraps.pdf">Slides<span class="sr-only">: Complementary Information and Learning Traps</span></a><a href="https://www.youtube.com/watch?v=pq-qn5nSH2Q">Talk<span class="sr-only">: Complementary Information and Learning Traps</span></a><button class="bib-toggle" aria-expanded="false" aria-controls="bib-17">BibTeX<span class="sr-only">: Complementary Information and Learning Traps</span></button></div>
+<div class="bib" id="bib-17" hidden><pre>@article{liang2020complementary,
   author = {Annie Liang and Xiaosheng Mu},
   title = {Complementary Information and Learning Traps},
   journal = {Quarterly Journal of Economics},
@@ -662,16 +633,16 @@
   number = {1},
   pages = {389--448},
   year = {2020}
-}</pre></div>
-            </article>
-
-            <article class="pub-entry" data-topics="ml-modeling">
-              <div class="pub-title"><a href="papers/pages/predicting-games.html">Predicting and Understanding Initial Play</a></div>
-              <div class="pub-authors"><a href="https://economics.mit.edu/people/faculty/drew-fudenberg">Drew Fudenberg</a> and Annie Liang</div>
-              <div class="pub-venue"><strong>American Economic Review</strong>, 2019</div>
-              <div class="pub-conf">Invited plenary at EC'19 ("Highlights Beyond EC")</div>
-              <div class="pub-links"><a href="papers/PredictingGames.pdf">PDF</a> <a href="slides/slides_PredictingGames.pdf">Slides</a> <a href="https://www.youtube.com/watch?v=Hzht3oL7PZ8">Talk</a> <a href="#" class="bibtex-toggle" onclick="this.parentElement.nextElementSibling.classList.toggle('open'); return false;">BibTeX</a></div>
-              <div class="bibtex-block"><pre>@article{fudenberg2019predicting,
+}</pre><button class="copy">Copy</button></div>
+</div>
+<div class="venue"><div class="journal">The Quarterly Journal of Economics</div><div>2020</div><div class="note">Extended abstract at EC&#x27;18</div></div>
+</article></li>
+<li class="paper" data-topics="ml"><article>
+<div class="paper-main">
+<h4><a href="papers/pages/predicting-games.html">Predicting and Understanding Initial Play</a></h4>
+<div class="authors">with <a class="coauthor" href="https://economics.mit.edu/people/faculty/drew-fudenberg">Drew Fudenberg</a></div><p class="summary">We combine machine learning with new experiments to spot patterns in how people first play strategic games and build better behavioral models.</p>
+<div class="links"><a href="papers/PredictingGames.pdf">PDF<span class="sr-only">: Predicting and Understanding Initial Play</span></a><a href="slides/slides_PredictingGames.pdf">Slides<span class="sr-only">: Predicting and Understanding Initial Play</span></a><a href="https://www.youtube.com/watch?v=Hzht3oL7PZ8">Talk<span class="sr-only">: Predicting and Understanding Initial Play</span></a><button class="bib-toggle" aria-expanded="false" aria-controls="bib-18">BibTeX<span class="sr-only">: Predicting and Understanding Initial Play</span></button></div>
+<div class="bib" id="bib-18" hidden><pre>@article{fudenberg2019predicting,
   author = {Drew Fudenberg and Annie Liang},
   title = {Predicting and Understanding Initial Play},
   journal = {American Economic Review},
@@ -679,143 +650,150 @@
   number = {12},
   pages = {4112--4141},
   year = {2019}
-}</pre></div>
-            </article>
-
-            <article class="pub-entry" data-topics="ml-modeling">
-              <div class="pub-title"><a href="papers/pages/preference-heterogeneity.html">Inference of Preference Heterogeneity from Choice Data</a></div>
-              <div class="pub-authors">Annie Liang</div>
-              <div class="pub-venue"><strong>Journal of Economic Theory</strong>, 2019</div>
-              <div class="pub-links"><a href="papers/PreferenceHeterogeneity.pdf">PDF</a> <a href="#" class="bibtex-toggle" onclick="this.parentElement.nextElementSibling.classList.toggle('open'); return false;">BibTeX</a></div>
-              <div class="bibtex-block"><pre>@article{liang2019inference,
+}</pre><button class="copy">Copy</button></div>
+</div>
+<div class="venue"><div class="journal">American Economic Review</div><div>2019</div><div class="note">Invited plenary at EC&#x27;19 (&quot;Highlights Beyond EC&quot;)</div></div>
+</article></li>
+<li class="paper" data-topics="ml"><article>
+<div class="paper-main">
+<h4><a href="papers/pages/preference-heterogeneity.html">Inference of Preference Heterogeneity from Choice Data</a></h4>
+<p class="summary">I study how to tell from people’s choices whether inconsistent behavior reflects mistakes or genuinely different preferences.</p>
+<div class="links"><a href="papers/PreferenceHeterogeneity.pdf">PDF<span class="sr-only">: Inference of Preference Heterogeneity from Choice Data</span></a><button class="bib-toggle" aria-expanded="false" aria-controls="bib-19">BibTeX<span class="sr-only">: Inference of Preference Heterogeneity from Choice Data</span></button></div>
+<div class="bib" id="bib-19" hidden><pre>@article{liang2019inference,
   author = {Annie Liang},
   title = {Inference of Preference Heterogeneity from Choice Data},
   journal = {Journal of Economic Theory},
   volume = {179},
   pages = {275--311},
   year = {2019}
-}</pre></div>
-            </article>
-
-            <article class="pub-entry" data-topics="info-acq">
-              <div class="pub-title"><a href="papers/pages/optimal-and-myopic.html">Optimal and Myopic Information Acquisition</a></div>
-              <div class="pub-authors">Annie Liang, <a href="https://www.xiaoshengmu.com/">Xiaosheng Mu</a>, and <a href="http://research.microsoft.com/en-us/um/people/vasy/">Vasilis Syrgkanis</a></div>
-              <div class="pub-conf">Extended abstract at EC'18</div>
-              <div class="pub-links"><a href="papers/Optimal_and_Myopic.pdf">PDF</a> <a href="slides/slides_OptimalandMyopic.pdf">Slides</a> <a href="https://dl.acm.org/doi/10.1145/3219166.3219214">Talk</a> <a href="#" class="bibtex-toggle" onclick="this.parentElement.nextElementSibling.classList.toggle('open'); return false;">BibTeX</a></div>
-              <div class="bibtex-block"><pre>@inproceedings{liang2018optimal,
+}</pre><button class="copy">Copy</button></div>
+</div>
+<div class="venue"><div class="journal">Journal of Economic Theory</div><div>2019</div></div>
+</article></li>
+<li class="paper" data-topics="info"><article>
+<div class="paper-main">
+<h4><a href="papers/pages/optimal-and-myopic.html">Optimal and Myopic Information Acquisition</a></h4>
+<div class="authors">with <a class="coauthor" href="https://www.xiaoshengmu.com/">Xiaosheng Mu</a> and <a class="coauthor" href="http://research.microsoft.com/en-us/um/people/vasy/">Vasilis Syrgkanis</a></div><p class="summary">We compare gathering information myopically, one period at a time, with fully forward-looking planning when learning from multiple sources over time.</p>
+<div class="links"><a href="papers/Optimal_and_Myopic.pdf">PDF<span class="sr-only">: Optimal and Myopic Information Acquisition</span></a><a href="slides/slides_OptimalandMyopic.pdf">Slides<span class="sr-only">: Optimal and Myopic Information Acquisition</span></a><a href="https://dl.acm.org/doi/10.1145/3219166.3219214">Talk<span class="sr-only">: Optimal and Myopic Information Acquisition</span></a><button class="bib-toggle" aria-expanded="false" aria-controls="bib-20">BibTeX<span class="sr-only">: Optimal and Myopic Information Acquisition</span></button></div>
+<div class="bib" id="bib-20" hidden><pre>@inproceedings{liang2018optimal,
   author = {Annie Liang and Xiaosheng Mu and Vasilis Syrgkanis},
   title = {Optimal and Myopic Information Acquisition},
   booktitle = {Proceedings of the 2018 ACM Conference on Economics and Computation},
   year = {2018}
-}</pre></div>
-            </article>
-        </div>
+}</pre><button class="copy">Copy</button></div>
+</div>
+<div class="venue"><div class="note">Extended abstract at EC&#x27;18</div></div>
+</article></li></ul></div>
 
-        </div><!-- /view-chronological -->
-
-
-      </div>
     </section>
 
-    <!-- ===== Teaching ===== -->
     <section id="teaching">
-      <div class="container">
-        <h2>Teaching</h2>
-
-        <article class="teaching-entry">
-          <h3>Information and Learning in Economic Theory</h3>
-          <p class="teaching-desc">I teach a graduate course on information and learning.</p>
-
-          <div class="paper-download" style="margin: 16px 0 24px;">
-            <a href="papers/lecture-notes/notes.pdf" class="download-btn">Complete Lecture Notes (PDF)</a>
-          </div>
-
-          <div class="teaching-downloads">
-            <h4 style="margin-bottom: 12px; font-weight: 600;">Chapters</h4>
-            <ol class="chapter-list">
-              <li><a href="papers/lecture-notes/ch1.pdf">Information Partitions and Knowledge</a></li>
-              <li><a href="papers/lecture-notes/ch2.pdf">Bayesian Updating and Beliefs</a></li>
-              <li><a href="papers/lecture-notes/ch3.pdf">Properties of Information</a></li>
-              <li><a href="papers/lecture-notes/ch4.pdf">Comparing Information I: The Blackwell Order</a></li>
-              <li><a href="papers/lecture-notes/ch5.pdf">Comparing Information II: Cost of Information</a></li>
-              <li><a href="papers/lecture-notes/ch6.pdf">Learning</a></li>
-              <li><a href="papers/lecture-notes/ch7.pdf">Model Uncertainty and Misspecification</a></li>
-              <li><a href="papers/lecture-notes/ch8.pdf">Information Design</a></li>
-            </ol>
-          </div>
-        </article>
+      <h2>Teaching</h2>
+      <div class="narrow-body">
+        <h3>Information and Learning in Economic Theory</h3>
+        <p class="muted section-desc">Lecture notes for my graduate course on information and learning.</p>
+        <p class="section-pdf"><a href="papers/lecture-notes/notes.pdf">Complete notes (PDF)</a></p>
+        <ol class="chapters">
+          <li><a href="papers/lecture-notes/ch1.pdf">Information Partitions and Knowledge</a></li>
+          <li><a href="papers/lecture-notes/ch2.pdf">Bayesian Updating and Beliefs</a></li>
+          <li><a href="papers/lecture-notes/ch3.pdf">Properties of Information</a></li>
+          <li><a href="papers/lecture-notes/ch4.pdf">Comparing Information I: The Blackwell Order</a></li>
+          <li><a href="papers/lecture-notes/ch5.pdf">Comparing Information II: Cost of Information</a></li>
+          <li><a href="papers/lecture-notes/ch6.pdf">Learning</a></li>
+          <li><a href="papers/lecture-notes/ch7.pdf">Model Uncertainty and Misspecification</a></li>
+          <li><a href="papers/lecture-notes/ch8.pdf">Information Design</a></li>
+        </ol>
       </div>
     </section>
 
-    <!-- ===== Other ===== -->
     <section id="other">
-      <div class="container">
-        <h2>Other</h2>
-
-        <article class="teaching-entry">
-          <h3>Russian Language Textbook</h3>
-          <p class="teaching-desc">A conversation-first Russian handbook for intermediate and advanced learners.</p>
-
-          <div class="paper-download" style="margin: 16px 0 24px;">
-            <a href="papers/russian/Russian_for_Conversation.pdf" class="download-btn">Complete Book (PDF)</a>
-          </div>
-
-          <div class="teaching-downloads">
-            <h4 style="margin-bottom: 12px; font-weight: 600;">Chapters</h4>
-            <ol class="chapter-list">
-              <li><a href="papers/russian/ch1.pdf">Descriptions of People and Personalities</a></li>
-              <li><a href="papers/russian/ch2.pdf">Expressing Opinions and Debating</a></li>
-              <li><a href="papers/russian/ch3.pdf">Society and Politics</a></li>
-              <li><a href="papers/russian/ch4.pdf">Social Media and Technology</a></li>
-              <li><a href="papers/russian/ch5.pdf">Telling Stories and Reacting to Them</a></li>
-            </ol>
-          </div>
-        </article>
+      <h2>Other</h2>
+      <div class="narrow-body">
+        <h3>Russian for Conversation</h3>
+        <p class="muted section-desc">A conversation-first Russian handbook for intermediate and advanced learners.</p>
+        <p class="section-pdf"><a href="papers/russian/Russian_for_Conversation.pdf">Complete book (PDF)</a></p>
       </div>
     </section>
-
-    <!-- ===== Contact ===== -->
-    <section id="contact">
-      <div class="container">
-        <h2>Contact</h2>
-        <div class="contact-info">
-          <p>Email: <a href="mailto:liang.annie.h@gmail.com">liang.annie.h@gmail.com</a></p>
-          <p>Kellogg Global Hub<br>2211 Campus Drive, Evanston IL 60208</p>
-        </div>
-      </div>
-    </section>
-
   </main>
+</div>
+<footer>
+  <p class="mobile-addr">Kellogg Global Hub, 2211 Campus Drive, Evanston, IL 60208</p>
+  <div>© 2026 Annie Liang</div>
+</footer>
 
-  <footer>
-    <div class="container">
-      <p>&copy; 2026 Annie Liang</p>
-    </div>
-  </footer>
-
-  <script>
-  function filterTopic(topic) {
-    var buttons = document.querySelectorAll('.filter-btn');
-    buttons.forEach(function(btn) { btn.classList.remove('active'); });
-    event.currentTarget.classList.add('active');
-
-    var entries = document.querySelectorAll('.pub-entry');
-
-    entries.forEach(function(entry) {
-      if (topic === 'all' || entry.dataset.topics.split(' ').indexOf(topic) !== -1) {
-        entry.style.display = '';
-      } else {
-        entry.style.display = 'none';
-      }
+<script>
+// Topic filter
+document.querySelectorAll('.filters button').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var topic = btn.dataset.topic;
+    document.querySelectorAll('.filters button').forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+    document.querySelectorAll('.paper').forEach(function (p) {
+      p.hidden = !(topic === 'all' || p.dataset.topics.split(' ').indexOf(topic) !== -1);
     });
+    document.querySelectorAll('.group').forEach(function (g) {
+      g.hidden = !g.querySelector('.paper:not([hidden])');
+    });
+  });
+});
+// BibTeX toggle and copy
+document.querySelectorAll('.bib-toggle').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var box = document.getElementById(btn.getAttribute('aria-controls'));
+    box.hidden = !box.hidden;
+    btn.setAttribute('aria-expanded', box.hidden ? 'false' : 'true');
+  });
+});
+document.querySelectorAll('.bib .copy').forEach(function (btn) {
+  var timer;
+  btn.addEventListener('click', function () {
+    var text = btn.parentElement.querySelector('pre').textContent;
+    if (navigator.clipboard) navigator.clipboard.writeText(text);
+    btn.textContent = 'Copied';
+    clearTimeout(timer);
+    timer = setTimeout(function () { btn.textContent = 'Copy'; }, 1500);
+  });
+});
+// Highlight the current section in the sidebar
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-nav a[href^="#"]'));
+  var items = links.map(function (a) {
+    return { link: a, el: document.querySelector(a.getAttribute('href')) };
+  }).filter(function (x) { return x.el; });
 
-    var sections = document.querySelectorAll('.pub-section');
-    sections.forEach(function(section) {
-      var visible = section.querySelectorAll('.pub-entry:not([style*="display: none"])');
-      section.style.display = visible.length ? '' : 'none';
+  function setActive(target) {
+    items.forEach(function (x) {
+      if (x.link === target) x.link.setAttribute('aria-current', 'true');
+      else x.link.removeAttribute('aria-current');
     });
   }
-  </script>
 
+  function update() {
+    var y = window.scrollY || window.pageYOffset;
+    if (y < 40) {
+      setActive(items[0].link);
+      return;
+    }
+    if (window.innerHeight + y >= document.documentElement.scrollHeight - 24) {
+      setActive(items[items.length - 1].link);
+      return;
+    }
+    var active = items[0].link;
+    for (var i = 0; i < items.length; i++) {
+      if (items[i].el.getBoundingClientRect().top <= 140) active = items[i].link;
+    }
+    setActive(active);
+  }
+
+  var ticking = false;
+  function onScroll() {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(function () { update(); ticking = false; });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll, { passive: true });
+  update();
+})();
+</script>
 </body>
 </html>

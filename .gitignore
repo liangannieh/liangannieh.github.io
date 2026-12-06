@@ -14,3 +14,9 @@
 
 # Dev-only test harnesses (not for the published site)
 philosophysortinghat/*.mjs
+
+# Private redesign mockup (local + Dropbox only; never publish)
+/redesign-mockup/
+
+# Private archive of earlier site versions (local + Dropbox only; never publish)
+/archive/
