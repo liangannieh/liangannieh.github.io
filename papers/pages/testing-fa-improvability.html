@@ -7,8 +7,8 @@
   <meta name="description" content="Eric Auerbach, Annie Liang, Kyohei Okumura, and Max Tabord-Meehan provide an econometric framework for testing whether algorithms can improve fairness without compromising accuracy.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400;1,600&amp;family=Source+Serif+4:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../site.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -28,31 +28,65 @@
   </script>
 </head>
 <body>
-  <header><div class="container"><h1><a href="../../index.html">Annie Liang</a></h1><nav aria-label="Main navigation"><ul><li><a href="../../index.html#about">About</a></li><li><a href="../../index.html#research">Research</a></li><li><a href="../../index.html#teaching">Teaching</a></li><li><a href="../../cv.html">CV</a></li><li><a href="../../index.html#contact">Contact</a></li></ul></nav></div></header>
-  <main>
-    <section class="paper-detail">
-      <div class="container">
-        <p class="paper-back"><a href="../../index.html#research">&larr; All research</a></p>
-        <h2>Testing the Fairness-Accuracy Improvability of Algorithms</h2>
-        <p class="pub-authors">Eric Auerbach, Annie Liang, Kyohei Okumura, and Max Tabord-Meehan</p>
-        <p class="pub-venue">2025</p>
-        <div class="paper-abstract">
-          <h3>Abstract</h3>
-          <p>Many organizations use algorithms that have a <em>disparate impact</em>, i.e., the benefits or harms of the algorithm fall disproportionately on certain social groups. Addressing an algorithm's disparate impact can be challenging, however, because it is often unclear whether it is possible to reduce this impact without sacrificing other objectives of the organization, such as accuracy or profit. Establishing the improvability of algorithms with respect to multiple criteria is of both conceptual and practical interest: in many settings, disparate impact that would otherwise be prohibited under US federal law is permissible if it is necessary to achieve a legitimate business interest. The question is how an analyst can formally substantiate, or refute, this "necessity" defense. In this paper, we provide an econometric framework for testing the hypothesis that it is possible to improve on the fairness of an algorithm without compromising on other pre-specified objectives. Our proposed test is simple to implement and can be applied under any exogenous constraint on the algorithm space. We establish the large-sample validity and consistency of our test, and microfound the test's <em>robustness to manipulation</em> based on a game between a policymaker and the analyst. Finally, we apply our approach to evaluate a healthcare algorithm originally considered by Obermeyer et al. (2019), and quantify the extent to which the algorithm's disparate impact can be reduced without compromising the accuracy of its predictions.</p>
+<a href="#paper" class="skip">Skip to paper</a>
+<div class="page">
+  <aside class="side">
+    <div class="side-inner">
+      <div class="side-id">
+        <a href="../../index.html" class="side-home"><img class="photo" src="../../mug_AL.jpeg" alt="Portrait of Annie Liang"></a>
+        <div>
+          <p class="side-name"><a href="../../index.html" class="side-home">Annie Liang</a></p>
+          <p class="titles"><span>Associate Professor of Economics</span><span>Associate Professor of Computer Science (by courtesy)</span><span class="inst">Northwestern University</span></p>
         </div>
-        <div class="paper-download"><a href="../Testing_FA_Improvability.pdf" class="download-btn">Download PDF</a></div>
-        <div class="paper-bibtex">
-          <h3>BibTeX</h3>
-          <div class="bibtex-block open"><pre>@unpublished{auerbach2025testing,
+      </div>
+      <nav aria-label="Site navigation" class="side-nav">
+        <a href="../../index.html#about">About</a>
+        <a href="../../index.html#research">Research</a>
+        <a href="../../index.html#teaching">Teaching</a>
+        <a href="../../index.html#other">Other</a>
+      </nav>
+      <div class="contact">
+        <span class="addr">Kellogg Global Hub<br>2211 Campus Drive<br>Evanston, IL 60208</span>
+      </div>
+    </div>
+  </aside>
+
+  <main id="paper">
+    <p class="back-home"><a href="../../index.html#research">All research</a></p>
+    <article class="paper-page">
+      <h1 class="paper-title">Testing the Fairness-Accuracy Improvability of Algorithms</h1>
+      <p class="paper-authors">Eric Auerbach, Annie Liang, Kyohei Okumura, and Max Tabord-Meehan</p>
+      <p class="paper-venue">2025</p>
+      <div class="links paper-links"><a href="../Testing_FA_Improvability.pdf">PDF<span class="sr-only">: Testing the Fairness-Accuracy Improvability of Algorithms</span></a></div>
+      <section class="paper-section">
+        <h3>Abstract</h3>
+        <p>Many organizations use algorithms that have a <em>disparate impact</em>, i.e., the benefits or harms of the algorithm fall disproportionately on certain social groups. Addressing an algorithm's disparate impact can be challenging, however, because it is often unclear whether it is possible to reduce this impact without sacrificing other objectives of the organization, such as accuracy or profit. Establishing the improvability of algorithms with respect to multiple criteria is of both conceptual and practical interest: in many settings, disparate impact that would otherwise be prohibited under US federal law is permissible if it is necessary to achieve a legitimate business interest. The question is how an analyst can formally substantiate, or refute, this "necessity" defense. In this paper, we provide an econometric framework for testing the hypothesis that it is possible to improve on the fairness of an algorithm without compromising on other pre-specified objectives. Our proposed test is simple to implement and can be applied under any exogenous constraint on the algorithm space. We establish the large-sample validity and consistency of our test, and microfound the test's <em>robustness to manipulation</em> based on a game between a policymaker and the analyst. Finally, we apply our approach to evaluate a healthcare algorithm originally considered by Obermeyer et al. (2019), and quantify the extent to which the algorithm's disparate impact can be reduced without compromising the accuracy of its predictions.</p>
+      </section>
+      <section class="paper-section">
+        <h3>BibTeX</h3>
+        <div class="bib"><pre>@unpublished{auerbach2025testing,
   author = {Eric Auerbach and Annie Liang and Kyohei Okumura and Max Tabord-Meehan},
   title = {Testing the Fairness-Accuracy Improvability of Algorithms},
   year = {2025},
   note = {R&amp;R at Journal of Political Economy}
-}</pre></div>
-        </div>
-      </div>
-    </section>
+}</pre><button class="copy" type="button">Copy</button></div>
+      </section>
+    </article>
   </main>
-  <footer><div class="container"><p>&copy; 2026 Annie Liang</p></div></footer>
+</div>
+<footer>
+  <p class="mobile-addr">Kellogg Global Hub, 2211 Campus Drive, Evanston, IL 60208</p>
+  <div>© 2026 Annie Liang</div>
+</footer>
+<script>
+document.querySelectorAll('.bib .copy').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var text = btn.parentElement.querySelector('pre').textContent;
+    if (navigator.clipboard) navigator.clipboard.writeText(text);
+    btn.textContent = 'Copied';
+    setTimeout(function () { btn.textContent = 'Copy'; }, 1500);
+  });
+});
+</script>
 </body>
 </html>

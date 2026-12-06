@@ -30,7 +30,7 @@ button { font: inherit; cursor: pointer; }
 .side-home { color: inherit; display: inline-block; }
 .side-home:hover { color: var(--accent); text-decoration: none; }
 .photo { width: 100%; max-width: 216px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius); display: block; }
-.side h1 { margin: 0; font-family: var(--serif); font-weight: 600; font-size: 30px; line-height: 1.2; }
+.side h1, .side .side-name { margin: 0; font-family: var(--serif); font-weight: 600; font-size: 30px; line-height: 1.2; }
 .titles { margin: 10px 0 0; font-size: 15px; line-height: 1.55; color: var(--text-2); }
 .titles span { display: block; padding-left: 1em; text-indent: -1em; }
 .titles .inst { margin-top: 8px; font-weight: 500; color: var(--text); }
@@ -111,6 +111,18 @@ h3 { margin: 0; font-family: var(--serif); font-weight: 600; font-size: 19px; }
 .cv-pub .j { font-style: italic; font-weight: 600; color: var(--accent); }
 .pdf-btn { display: inline-block; margin-top: 4px; padding: 6px 14px; border: 1px solid var(--accent); border-radius: var(--radius); font-size: 15px; transition: background-color 0.15s, color 0.15s; }
 .pdf-btn:hover { background: var(--accent); color: #fff; text-decoration: none; }
+
+/* Paper pages (papers/pages/*.html) */
+.paper-page { max-width: 760px; }
+.paper-title { margin: 0 0 10px; font-family: var(--serif); font-weight: 600; font-size: 30px; line-height: 1.25; }
+.paper-authors { margin: 0; font-size: 17px; color: var(--text-2); }
+.paper-venue { margin: 6px 0 0; font-size: 16px; }
+.paper-venue strong { font-style: italic; font-weight: 600; color: var(--accent); }
+.paper-conf { margin: 2px 0 0; font-size: 16px; }
+.paper-links { margin-top: 14px; }
+.paper-section { margin-top: 36px; }
+.paper-section h3 { margin: 0 0 10px; font-size: 19px; }
+.paper-section p { margin: 0 0 14px; }
 
 /* Tablets and narrow split-screen windows */
 @media (max-width: 960px) {

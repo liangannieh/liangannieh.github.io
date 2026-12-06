@@ -7,8 +7,8 @@
   <meta name="description" content="Drew Fudenberg and Annie Liang study delegation to an AI that could be aligned or misaligned, characterizing the efficient frontier of achievable best- and worst-case payoffs.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400;1,600&amp;family=Source+Serif+4:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../site.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -29,32 +29,66 @@
   </script>
 </head>
 <body>
-  <header><div class="container"><h1><a href="../../index.html">Annie Liang</a></h1><nav aria-label="Main navigation"><ul><li><a href="../../index.html#about">About</a></li><li><a href="../../index.html#research">Research</a></li><li><a href="../../index.html#teaching">Teaching</a></li><li><a href="../../cv.html">CV</a></li><li><a href="../../index.html#contact">Contact</a></li></ul></nav></div></header>
-  <main>
-    <section class="paper-detail">
-      <div class="container">
-        <p class="paper-back"><a href="../../index.html#research">&larr; All research</a></p>
-        <h2>Friend or Foe: Delegating to an AI whose Alignment is Unknown</h2>
-        <p class="pub-authors">Drew Fudenberg and Annie Liang</p>
-        <p class="pub-venue">2026 &middot; R&amp;R at <strong>American Economic Review</strong></p>
-        <p class="pub-conf">Extended abstract at EC'26</p>
-        <div class="paper-abstract">
-          <h3>Abstract</h3>
-          <p>We study delegation of a risky decision to an AI whose objective may be <em>aligned</em> or <em>misaligned</em> with the designer's. The designer limits the AI's discretion using treatment-rate constraints and restrictions on input informativeness. We characterize the best- and worst-case payoff frontier and the choices that implement it. As the designer accepts more downside risk, delegation expands from individuals with more uncertain outcomes to individuals with more certain ones. Conditional on delegation, the optimal input restrictions are asymmetric, permitting informativeness in one direction (e.g., treatment success) but restricting it in the other (e.g., treatment harm).</p>
+<a href="#paper" class="skip">Skip to paper</a>
+<div class="page">
+  <aside class="side">
+    <div class="side-inner">
+      <div class="side-id">
+        <a href="../../index.html" class="side-home"><img class="photo" src="../../mug_AL.jpeg" alt="Portrait of Annie Liang"></a>
+        <div>
+          <p class="side-name"><a href="../../index.html" class="side-home">Annie Liang</a></p>
+          <p class="titles"><span>Associate Professor of Economics</span><span>Associate Professor of Computer Science (by courtesy)</span><span class="inst">Northwestern University</span></p>
         </div>
-        <div class="paper-download"><a href="../AI_Alignment.pdf" class="download-btn">Download PDF</a></div>
-        <div class="paper-bibtex">
-          <h3>BibTeX</h3>
-          <div class="bibtex-block open"><pre>@unpublished{fudenberg2026friend,
+      </div>
+      <nav aria-label="Site navigation" class="side-nav">
+        <a href="../../index.html#about">About</a>
+        <a href="../../index.html#research">Research</a>
+        <a href="../../index.html#teaching">Teaching</a>
+        <a href="../../index.html#other">Other</a>
+      </nav>
+      <div class="contact">
+        <span class="addr">Kellogg Global Hub<br>2211 Campus Drive<br>Evanston, IL 60208</span>
+      </div>
+    </div>
+  </aside>
+
+  <main id="paper">
+    <p class="back-home"><a href="../../index.html#research">All research</a></p>
+    <article class="paper-page">
+      <h1 class="paper-title">Friend or Foe: Delegating to an AI whose Alignment is Unknown</h1>
+      <p class="paper-authors">Drew Fudenberg and Annie Liang</p>
+      <p class="paper-venue">2026 &middot; R&amp;R at <strong>American Economic Review</strong></p>
+      <p class="paper-conf">Extended abstract at EC'26</p>
+      <div class="links paper-links"><a href="../AI_Alignment.pdf">PDF<span class="sr-only">: Friend or Foe: Delegating to an AI whose Alignment is Unknown</span></a></div>
+      <section class="paper-section">
+        <h3>Abstract</h3>
+        <p>We study delegation of a risky decision to an AI whose objective may be <em>aligned</em> or <em>misaligned</em> with the designer's. The designer limits the AI's discretion using treatment-rate constraints and restrictions on input informativeness. We characterize the best- and worst-case payoff frontier and the choices that implement it. As the designer accepts more downside risk, delegation expands from individuals with more uncertain outcomes to individuals with more certain ones. Conditional on delegation, the optimal input restrictions are asymmetric, permitting informativeness in one direction (e.g., treatment success) but restricting it in the other (e.g., treatment harm).</p>
+      </section>
+      <section class="paper-section">
+        <h3>BibTeX</h3>
+        <div class="bib"><pre>@unpublished{fudenberg2026friend,
   author = {Drew Fudenberg and Annie Liang},
   title = {Friend or Foe: Delegating to an {AI} whose Alignment is Unknown},
   year = {2026},
   note = {R\&amp;R at American Economic Review}
-}</pre></div>
-        </div>
-      </div>
-    </section>
+}</pre><button class="copy" type="button">Copy</button></div>
+      </section>
+    </article>
   </main>
-  <footer><div class="container"><p>&copy; 2026 Annie Liang</p></div></footer>
+</div>
+<footer>
+  <p class="mobile-addr">Kellogg Global Hub, 2211 Campus Drive, Evanston, IL 60208</p>
+  <div>© 2026 Annie Liang</div>
+</footer>
+<script>
+document.querySelectorAll('.bib .copy').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var text = btn.parentElement.querySelector('pre').textContent;
+    if (navigator.clipboard) navigator.clipboard.writeText(text);
+    btn.textContent = 'Copied';
+    setTimeout(function () { btn.textContent = 'Copy'; }, 1500);
+  });
+});
+</script>
 </body>
 </html>

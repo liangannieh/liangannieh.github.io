@@ -7,8 +7,8 @@
   <meta name="description" content="Drew Fudenberg and Annie Liang use machine learning to uncover regularities in the initial play of matrix games, improving model accuracy with algorithmically generated games.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400;1,600&amp;family=Source+Serif+4:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../site.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -29,27 +29,44 @@
   </script>
 </head>
 <body>
-  <header><div class="container"><h1><a href="../../index.html">Annie Liang</a></h1><nav aria-label="Main navigation"><ul><li><a href="../../index.html#about">About</a></li><li><a href="../../index.html#research">Research</a></li><li><a href="../../index.html#teaching">Teaching</a></li><li><a href="../../cv.html">CV</a></li><li><a href="../../index.html#contact">Contact</a></li></ul></nav></div></header>
-  <main>
-    <section class="paper-detail">
-      <div class="container">
-        <p class="paper-back"><a href="../../index.html#research">&larr; All research</a></p>
-        <h2>Predicting and Understanding Initial Play</h2>
-        <p class="pub-authors">Drew Fudenberg and Annie Liang</p>
-        <p class="pub-venue">American Economic Review, 2019</p>
-        <p class="pub-conf">Invited plenary at EC'19</p>
-        <div class="paper-abstract">
-          <h3>Abstract</h3>
-          <p>We use machine learning to uncover regularities in the initial play of matrix games. We first train a prediction algorithm on data from past experiments. Examining the games where our algorithm predicts correctly, but existing economic models don't, leads us to add a parameter to the best performing model that improves predictive accuracy. We then observe play in a collection of new "algorithmically generated" games, and learn that we can obtain even better predictions with a hybrid model that uses a decision tree to decide game-by-game which of two economic models to use for prediction.</p>
+<a href="#paper" class="skip">Skip to paper</a>
+<div class="page">
+  <aside class="side">
+    <div class="side-inner">
+      <div class="side-id">
+        <a href="../../index.html" class="side-home"><img class="photo" src="../../mug_AL.jpeg" alt="Portrait of Annie Liang"></a>
+        <div>
+          <p class="side-name"><a href="../../index.html" class="side-home">Annie Liang</a></p>
+          <p class="titles"><span>Associate Professor of Economics</span><span>Associate Professor of Computer Science (by courtesy)</span><span class="inst">Northwestern University</span></p>
         </div>
-        <div class="paper-download">
-          <a href="../PredictingGames.pdf" class="download-btn">Download PDF</a>
-          <a href="../../slides/slides_PredictingGames.pdf" class="download-btn" style="margin-left:12px; background: var(--color-text-secondary);">Slides</a>
-          <a href="https://www.youtube.com/watch?v=Hzht3oL7PZ8" class="download-btn" style="margin-left:12px; background: var(--color-text-secondary);" target="_blank" rel="noopener">Talk</a>
-        </div>
-        <div class="paper-bibtex">
-          <h3>BibTeX</h3>
-          <div class="bibtex-block open"><pre>@article{fudenberg2019predicting,
+      </div>
+      <nav aria-label="Site navigation" class="side-nav">
+        <a href="../../index.html#about">About</a>
+        <a href="../../index.html#research">Research</a>
+        <a href="../../index.html#teaching">Teaching</a>
+        <a href="../../index.html#other">Other</a>
+      </nav>
+      <div class="contact">
+        <span class="addr">Kellogg Global Hub<br>2211 Campus Drive<br>Evanston, IL 60208</span>
+      </div>
+    </div>
+  </aside>
+
+  <main id="paper">
+    <p class="back-home"><a href="../../index.html#research">All research</a></p>
+    <article class="paper-page">
+      <h1 class="paper-title">Predicting and Understanding Initial Play</h1>
+      <p class="paper-authors">Drew Fudenberg and Annie Liang</p>
+      <p class="paper-venue"><strong>American Economic Review</strong>, 2019</p>
+      <p class="paper-conf">Invited plenary at EC'19</p>
+      <div class="links paper-links"><a href="../PredictingGames.pdf">PDF<span class="sr-only">: Predicting and Understanding Initial Play</span></a><a href="../../slides/slides_PredictingGames.pdf">Slides<span class="sr-only">: Predicting and Understanding Initial Play</span></a><a href="https://www.youtube.com/watch?v=Hzht3oL7PZ8" target="_blank" rel="noopener">Talk<span class="sr-only">: Predicting and Understanding Initial Play</span></a></div>
+      <section class="paper-section">
+        <h3>Abstract</h3>
+        <p>We use machine learning to uncover regularities in the initial play of matrix games. We first train a prediction algorithm on data from past experiments. Examining the games where our algorithm predicts correctly, but existing economic models don't, leads us to add a parameter to the best performing model that improves predictive accuracy. We then observe play in a collection of new "algorithmically generated" games, and learn that we can obtain even better predictions with a hybrid model that uses a decision tree to decide game-by-game which of two economic models to use for prediction.</p>
+      </section>
+      <section class="paper-section">
+        <h3>BibTeX</h3>
+        <div class="bib"><pre>@article{fudenberg2019predicting,
   author = {Drew Fudenberg and Annie Liang},
   title = {Predicting and Understanding Initial Play},
   journal = {American Economic Review},
@@ -57,11 +74,24 @@
   number = {12},
   pages = {4112--4141},
   year = {2019}
-}</pre></div>
-        </div>
-      </div>
-    </section>
+}</pre><button class="copy" type="button">Copy</button></div>
+      </section>
+    </article>
   </main>
-  <footer><div class="container"><p>&copy; 2026 Annie Liang</p></div></footer>
+</div>
+<footer>
+  <p class="mobile-addr">Kellogg Global Hub, 2211 Campus Drive, Evanston, IL 60208</p>
+  <div>© 2026 Annie Liang</div>
+</footer>
+<script>
+document.querySelectorAll('.bib .copy').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var text = btn.parentElement.querySelector('pre').textContent;
+    if (navigator.clipboard) navigator.clipboard.writeText(text);
+    btn.textContent = 'Copied';
+    setTimeout(function () { btn.textContent = 'Copy'; }, 1500);
+  });
+});
+</script>
 </body>
 </html>
